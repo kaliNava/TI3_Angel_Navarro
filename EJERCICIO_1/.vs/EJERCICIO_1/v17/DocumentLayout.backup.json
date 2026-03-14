@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\ejercicio_1\\estructuras\\listaenlazadapersonas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\estructuras\\listaenlazadapersonas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\ejercicio_1\\estructuras\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\estructuras\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\ejercicio_1\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|c:\\users\\angel nava\\music\\visual proyectos\\ejercicios pre parcial 1\\ejercicio_1\\ejercicio_1\\frmlistaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\frmlistaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\ejercicio_1\\frmlistaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\frmlistaenlazada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\ejercicio_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06C864-679F-47F5-8B51-F372C9A995F5}|EJERCICIO_1\\EJERCICIO_1.csproj|solutionrelative:ejercicio_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmListaEnlazada.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\FrmListaEnlazada.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\FrmListaEnlazada.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\FrmListaEnlazada.cs",
+              "RelativeToolTip": "EJERCICIO_1\\FrmListaEnlazada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:37:06.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmListaEnlazada.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\FrmListaEnlazada.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\FrmListaEnlazada.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\FrmListaEnlazada.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EJERCICIO_1\\FrmListaEnlazada.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:46:10.46Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Program.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\Program.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Program.cs",
+              "RelativeToolTip": "EJERCICIO_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:15:33.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListaEnlazadaPersonas.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Estructuras\\ListaEnlazadaPersonas.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\Estructuras\\ListaEnlazadaPersonas.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Estructuras\\ListaEnlazadaPersonas.cs",
+              "RelativeToolTip": "EJERCICIO_1\\Estructuras\\ListaEnlazadaPersonas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:05:06.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Estructuras\\Nodo.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\Estructuras\\Nodo.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\Estructuras\\Nodo.cs",
+              "RelativeToolTip": "EJERCICIO_1\\Estructuras\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:04:16.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\MODELS\\Persona.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_1\\MODELS\\Persona.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_1\\EJERCICIO_1\\MODELS\\Persona.cs",
+              "RelativeToolTip": "EJERCICIO_1\\MODELS\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:01:46.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

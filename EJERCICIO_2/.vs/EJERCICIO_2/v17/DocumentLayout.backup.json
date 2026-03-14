@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\ejercicio_2\\frmmetadatosimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|solutionrelative:ejercicio_2\\frmmetadatosimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\ejercicio_2\\estructuras\\linkedlistmetadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|solutionrelative:ejercicio_2\\estructuras\\linkedlistmetadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\ejercicio_2\\models\\metaimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|solutionrelative:ejercicio_2\\models\\metaimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|c:\\users\\angel nava\\music\\visual proyectos\\ejercicios pre parcial 1\\ejercicio_2\\ejercicio_2\\frmmetadatosimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|solutionrelative:ejercicio_2\\frmmetadatosimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\ejercicio_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948DEC6E-DAE8-44E0-946A-08E019537E1C}|EJERCICIO_2\\EJERCICIO_2.csproj|solutionrelative:ejercicio_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMetadatosImagen.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\FrmMetadatosImagen.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EJERCICIO_2\\FrmMetadatosImagen.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:58:20.501Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMetadatosImagen.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "RelativeToolTip": "EJERCICIO_2\\FrmMetadatosImagen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:12:09.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\Program.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_2\\Program.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\Program.cs",
+              "RelativeToolTip": "EJERCICIO_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:12:44.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinkedListMetadatos.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\ESTRUCTURAS\\LinkedListMetadatos.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_2\\ESTRUCTURAS\\LinkedListMetadatos.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\ESTRUCTURAS\\LinkedListMetadatos.cs",
+              "RelativeToolTip": "EJERCICIO_2\\ESTRUCTURAS\\LinkedListMetadatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:11:24.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MetaImagen.cs",
+              "DocumentMoniker": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\MODELS\\MetaImagen.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_2\\MODELS\\MetaImagen.cs",
+              "ToolTip": "C:\\Users\\ANGEL NAVA\\Music\\VISUAL PROYECTOS\\EJERCICIOS PRE PARCIAL 1\\EJERCICIO_2\\EJERCICIO_2\\MODELS\\MetaImagen.cs",
+              "RelativeToolTip": "EJERCICIO_2\\MODELS\\MetaImagen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:10:43.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
